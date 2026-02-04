@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import {Heading, Link, Text, Code, Flex, Box} from "@chakra-ui/core";
+import {Heading, Link, Text, Code, Flex} from "@chakra-ui/core";
 
 export default function Home() {
   return (
@@ -38,10 +38,10 @@ export default function Home() {
           </p>
         </div>
         <Flex flexWrap="wrap" alignItems="center" justifyContent="center" maxW="800px">
-          <Box as="a" href="https://nextjs.org/docs" p="6" m="4" borderWidth="1px" rounded="lg" flexBasis={["auto", "45%"]} _hover={{ boxShadow: "lg" }}>
+          <Link as="a" href="https://nextjs.org/docs" p="6" m="4" borderWidth="1px" rounded="lg" flexBasis={["auto", "45%"]} _hover={{ boxShadow: "lg" }}>
             <Heading as="h3" size="lg" mb="2">Documentation &rarr;</Heading>
             <Text fontSize="lg">Find in-depth information about Next.js features and API.</Text>
-          </Box>
+          </Link>
         </Flex>
       </main>
     </div>
